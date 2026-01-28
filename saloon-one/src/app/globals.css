@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #D4AF37;
+  --black: #1a1a1a;
+  --cream: #F5F5DC;
+  --gray: #4a4a4a;
+}
+
+body {
+  font-family: var(--font-lato);
+  color: var(--black);
+  background: var(--cream);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair);
+}

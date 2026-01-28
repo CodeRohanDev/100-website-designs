@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --purple: #6A0DAD;
+  --navy: #001F3F;
+  --lavender: #E6E6FA;
+  --violet: #8A2BE2;
+}
+
+body {
+  font-family: var(--font-raleway);
+  color: var(--navy);
+  background: var(--lavender);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-montserrat);
+}

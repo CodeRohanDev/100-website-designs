@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --pink: #FF69B4;
+  --light-pink: #FFB6C1;
+  --white: #FFFFFF;
+  --dark: #2C2C2C;
+}
+
+body {
+  font-family: var(--font-inter);
+  color: var(--dark);
+  background: var(--white);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-poppins);
+}

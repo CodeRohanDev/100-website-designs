@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --teal: #008080;
+  --dark-teal: #006666;
+  --light-gray: #F5F5F5;
+  --charcoal: #333333;
+}
+
+body {
+  font-family: var(--font-roboto);
+  color: var(--charcoal);
+  background: var(--light-gray);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-oswald);
+}

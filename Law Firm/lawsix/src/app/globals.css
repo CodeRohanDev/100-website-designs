@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family: var(--font-roboto);
+  background-color: #ffffff;
+  color: #1f2937;
+}

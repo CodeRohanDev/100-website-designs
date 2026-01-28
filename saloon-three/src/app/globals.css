@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --green: #2D5016;
+  --sage: #87A96B;
+  --cream: #FAF3E0;
+  --earth: #8B7355;
+}
+
+body {
+  font-family: var(--font-lora);
+  color: var(--green);
+  background: var(--cream);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-merriweather);
+}

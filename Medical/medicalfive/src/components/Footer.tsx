@@ -1,0 +1,39 @@
+import Link from "next/link";
+
+export default function Footer() {
+    return (
+        <footer className="bg-purple-900 text-white py-12">
+            <div className="max-w-7xl mx-auto px-4">
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
+                            <span className="text-3xl">🌸</span>
+                            <span className="text-rose-400">Serenity</span>
+                        </h3>
+                        <p className="text-purple-200">Women's health & wellness</p>
+                    </div>
+                    <div>
+                        <h4 className="font-bold mb-4 text-rose-400">Quick Links</h4>
+                        <div className="space-y-2">
+                            <Link href="/services" className="block hover:text-rose-400 transition">Services</Link>
+                            <Link href="/doctors" className="block hover:text-rose-400 transition">Our Doctors</Link>
+                            <Link href="/about" className="block hover:text-rose-400 transition">About Us</Link>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 className="font-bold mb-4 text-rose-400">Contact</h4>
+                        <p className="text-purple-200">555 Wellness Way<br />Portland, OR 97201</p>
+                        <p className="text-purple-200 mt-2">Phone: (503) 555-WOMEN</p>
+                    </div>
+                    <div>
+                        <h4 className="font-bold mb-4 text-rose-400">Hours</h4>
+                        <p className="text-purple-200">Mon-Fri: 8am - 6pm<br />Sat: 9am - 2pm<br />Sun: Closed</p>
+                    </div>
+                </div>
+                <div className="border-t border-purple-800 pt-8 text-center text-purple-300">
+                    <p>&copy; 2026 Serenity Women's Health Center. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    );
+}
